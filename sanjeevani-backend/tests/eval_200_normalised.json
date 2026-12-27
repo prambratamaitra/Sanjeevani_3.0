@@ -1,0 +1,2053 @@
+{
+  "overall": {
+    "total": 200,
+    "strict_hits": 134,
+    "strict_pct": 67.0,
+    "equiv_hits": 165,
+    "equiv_pct": 82.5
+  },
+  "by_category": {
+    "english": {
+      "total": 80,
+      "strict_hits": 46,
+      "strict_pct": 57.5,
+      "equiv_hits": 61,
+      "equiv_pct": 76.2,
+      "avg_adj_latency_ms": 5034.2
+    },
+    "hinglish": {
+      "total": 50,
+      "strict_hits": 29,
+      "strict_pct": 58.0,
+      "equiv_hits": 38,
+      "equiv_pct": 76.0,
+      "avg_adj_latency_ms": 5281.8
+    },
+    "negation": {
+      "total": 35,
+      "strict_hits": 24,
+      "strict_pct": 68.6,
+      "equiv_hits": 31,
+      "equiv_pct": 88.6,
+      "avg_adj_latency_ms": 4246.5
+    },
+    "nonsense": {
+      "total": 20,
+      "strict_hits": 20,
+      "strict_pct": 100.0,
+      "equiv_hits": 20,
+      "equiv_pct": 100.0,
+      "avg_adj_latency_ms": 2199.0
+    },
+    "emergency": {
+      "total": 15,
+      "strict_hits": 15,
+      "strict_pct": 100.0,
+      "equiv_hits": 15,
+      "equiv_pct": 100.0,
+      "avg_adj_latency_ms": 0.4
+    }
+  },
+  "rows": [
+    {
+      "id": 1,
+      "category": "english",
+      "query": "burning sensation in chest after meals",
+      "expected": "Acidity",
+      "ok": true,
+      "top1": "Gastroesophageal Reflux Disease (GERD)",
+      "latency_ms": 14667.1,
+      "equiv_ok": true
+    },
+    {
+      "id": 2,
+      "category": "english",
+      "query": "throbbing one-sided headache with nausea",
+      "expected": "Migraine",
+      "ok": true,
+      "top1": "Migraine",
+      "latency_ms": 6245.6,
+      "equiv_ok": true
+    },
+    {
+      "id": 3,
+      "category": "english",
+      "query": "painful swollen joints in the morning",
+      "expected": "Arthritis",
+      "ok": true,
+      "top1": "Joint Pain",
+      "latency_ms": 13794.4,
+      "equiv_ok": true
+    },
+    {
+      "id": 4,
+      "category": "english",
+      "query": "cannot fall asleep and tossing all night",
+      "expected": "Insomnia",
+      "ok": true,
+      "top1": "Insomnia",
+      "latency_ms": 10431.0,
+      "equiv_ok": true
+    },
+    {
+      "id": 5,
+      "category": "english",
+      "query": "sore throat and chest congestion with dry cough",
+      "expected": "Cough",
+      "ok": true,
+      "top1": "Cough",
+      "latency_ms": 6766.8,
+      "equiv_ok": true
+    },
+    {
+      "id": 6,
+      "category": "english",
+      "query": "frequent urination and constant tiredness",
+      "expected": "Diabetes",
+      "ok": true,
+      "top1": "Diabetes",
+      "latency_ms": 6856.1,
+      "equiv_ok": true
+    },
+    {
+      "id": 7,
+      "category": "english",
+      "query": "hard stools and infrequent bowel movements",
+      "expected": "Constipation",
+      "ok": true,
+      "top1": "Constipation",
+      "latency_ms": 26883.5,
+      "equiv_ok": true
+    },
+    {
+      "id": 8,
+      "category": "english",
+      "query": "itchy red skin rash after touching detergent",
+      "expected": "Skin Allergy",
+      "ok": false,
+      "top1": "Contact Dermatitis",
+      "latency_ms": 6502.8,
+      "equiv_ok": true
+    },
+    {
+      "id": 9,
+      "category": "english",
+      "query": "excessive worry, racing thoughts and restlessness",
+      "expected": "Anxiety",
+      "ok": true,
+      "top1": "Anxiety Disorder",
+      "latency_ms": 6972.6,
+      "equiv_ok": true
+    },
+    {
+      "id": 10,
+      "category": "english",
+      "query": "rapid hair loss and thinning patches on scalp",
+      "expected": "Alopecia",
+      "ok": true,
+      "top1": "Alopecia",
+      "latency_ms": 6712.9,
+      "equiv_ok": true
+    },
+    {
+      "id": 11,
+      "category": "english",
+      "query": "flaky itchy scalp with white dandruff flakes",
+      "expected": "Dandruff",
+      "ok": true,
+      "top1": "Dandruff",
+      "latency_ms": 10525.8,
+      "equiv_ok": true
+    },
+    {
+      "id": 12,
+      "category": "english",
+      "query": "lower back muscle stiffness and difficulty bending",
+      "expected": "Back Pain",
+      "ok": true,
+      "top1": "Back Pain",
+      "latency_ms": 6314.1,
+      "equiv_ok": true
+    },
+    {
+      "id": 13,
+      "category": "english",
+      "query": "sour burps and acid reflux at night",
+      "expected": "Acidity",
+      "ok": true,
+      "top1": "Acidity",
+      "latency_ms": 10778.8,
+      "equiv_ok": true
+    },
+    {
+      "id": 14,
+      "category": "english",
+      "query": "sharp pulsating pain near one temple with light sensitivity",
+      "expected": "Migraine",
+      "ok": true,
+      "top1": "Migraine",
+      "latency_ms": 9918.7,
+      "equiv_ok": true
+    },
+    {
+      "id": 15,
+      "category": "english",
+      "query": "stiff knees and aching finger joints when waking up",
+      "expected": "Arthritis",
+      "ok": true,
+      "top1": "Osteoarthritis",
+      "latency_ms": 7021.4,
+      "equiv_ok": true
+    },
+    {
+      "id": 16,
+      "category": "english",
+      "query": "trouble staying asleep and waking up exhausted every day",
+      "expected": "Insomnia",
+      "ok": true,
+      "top1": "Sleep Apnea",
+      "latency_ms": 6646.6,
+      "equiv_ok": true
+    },
+    {
+      "id": 17,
+      "category": "english",
+      "query": "persistent dry tickle in throat and hacking cough",
+      "expected": "Cough",
+      "ok": true,
+      "top1": "Cough",
+      "latency_ms": 6565.9,
+      "equiv_ok": true
+    },
+    {
+      "id": 18,
+      "category": "english",
+      "query": "increased thirst, frequent peeing, and slow healing cuts",
+      "expected": "Diabetes",
+      "ok": true,
+      "top1": "Diabetes Mellitus",
+      "latency_ms": 11104.5,
+      "equiv_ok": true
+    },
+    {
+      "id": 19,
+      "category": "english",
+      "query": "difficulty passing stool and bloating for four days",
+      "expected": "Constipation",
+      "ok": true,
+      "top1": "Constipation",
+      "latency_ms": 14057.0,
+      "equiv_ok": true
+    },
+    {
+      "id": 20,
+      "category": "english",
+      "query": "red hives and itching on arms after new soap",
+      "expected": "Skin Allergy",
+      "ok": true,
+      "top1": "Contact Dermatitis",
+      "latency_ms": 11209.8,
+      "equiv_ok": true
+    },
+    {
+      "id": 21,
+      "category": "english",
+      "query": "constant nervousness, palpitations, and sweating without reason",
+      "expected": "Anxiety",
+      "ok": true,
+      "top1": "Anxiety",
+      "latency_ms": 6843.8,
+      "equiv_ok": true
+    },
+    {
+      "id": 22,
+      "category": "english",
+      "query": "excessive hair shedding on pillow and widening part line",
+      "expected": "Alopecia",
+      "ok": true,
+      "top1": "Hair Loss",
+      "latency_ms": 17173.2,
+      "equiv_ok": true
+    },
+    {
+      "id": 23,
+      "category": "english",
+      "query": "white dusty flakes falling from scalp onto shoulders",
+      "expected": "Dandruff",
+      "ok": true,
+      "top1": "Dandruff",
+      "latency_ms": 6544.4,
+      "equiv_ok": true
+    },
+    {
+      "id": 24,
+      "category": "english",
+      "query": "dull ache in lumbar region after sitting all day",
+      "expected": "Back Pain",
+      "ok": true,
+      "top1": "Back Pain",
+      "latency_ms": 6665.9,
+      "equiv_ok": true
+    },
+    {
+      "id": 25,
+      "category": "english",
+      "query": "bloating, heavy stomach, and belching after eating spicy food",
+      "expected": "Indigestion",
+      "ok": true,
+      "top1": "Indigestion",
+      "latency_ms": 6696.5,
+      "equiv_ok": true
+    },
+    {
+      "id": 26,
+      "category": "english",
+      "query": "watery loose stools multiple times a day with cramps",
+      "expected": "Diarrhea",
+      "ok": false,
+      "top1": "Irritable Bowel Syndrome (IBS)",
+      "latency_ms": 6632.8,
+      "equiv_ok": true
+    },
+    {
+      "id": 27,
+      "category": "english",
+      "query": "runny nose, sneezing fits, and mild sore throat",
+      "expected": "Common Cold",
+      "ok": true,
+      "top1": "Common Cold",
+      "latency_ms": 7098.2,
+      "equiv_ok": true
+    },
+    {
+      "id": 28,
+      "category": "english",
+      "query": "high body temperature with chills and body ache",
+      "expected": "Fever",
+      "ok": true,
+      "top1": "Fever",
+      "latency_ms": 6828.2,
+      "equiv_ok": true
+    },
+    {
+      "id": 29,
+      "category": "english",
+      "query": "wheezing sound while breathing and shortness of breath",
+      "expected": "Asthma",
+      "ok": true,
+      "top1": "Asthma",
+      "latency_ms": 7226.5,
+      "equiv_ok": true
+    },
+    {
+      "id": 30,
+      "category": "english",
+      "query": "facial pressure, blocked nose, and thick nasal discharge",
+      "expected": "Sinusitis",
+      "ok": true,
+      "top1": "Chronic Sinusitis",
+      "latency_ms": 14177.2,
+      "equiv_ok": true
+    },
+    {
+      "id": 31,
+      "category": "english",
+      "query": "red watery itchy eyes in dusty weather",
+      "expected": "Conjunctivitis",
+      "ok": true,
+      "top1": "Conjunctivitis",
+      "latency_ms": 6589.8,
+      "equiv_ok": true
+    },
+    {
+      "id": 32,
+      "category": "english",
+      "query": "painful red pimples and clogged pores on cheeks",
+      "expected": "Acne",
+      "ok": true,
+      "top1": "Acne",
+      "latency_ms": 6602.0,
+      "equiv_ok": true
+    },
+    {
+      "id": 33,
+      "category": "english",
+      "query": "dry cracked scaly patches on elbows and knees that itch",
+      "expected": "Eczema",
+      "ok": false,
+      "top1": "Eczema (Atopic Dermatitis)",
+      "latency_ms": 28278.5,
+      "equiv_ok": true
+    },
+    {
+      "id": 34,
+      "category": "english",
+      "query": "silvery scaly thickened skin plaques on scalp and elbows",
+      "expected": "Psoriasis",
+      "ok": true,
+      "top1": "Psoriasis",
+      "latency_ms": 15890.9,
+      "equiv_ok": true
+    },
+    {
+      "id": 35,
+      "category": "english",
+      "query": "burning pain while urinating and urge to pee often",
+      "expected": "Urinary Tract Infection",
+      "ok": false,
+      "top1": "Cystitis",
+      "latency_ms": 7848.0,
+      "equiv_ok": true
+    },
+    {
+      "id": 36,
+      "category": "english",
+      "query": "severe pain in side radiating to groin with nausea",
+      "expected": "Kidney Stones",
+      "ok": true,
+      "top1": "Hydronephrosis",
+      "latency_ms": 9068.8,
+      "equiv_ok": true
+    },
+    {
+      "id": 37,
+      "category": "english",
+      "query": "pale skin, dizziness, and feeling weak and tired",
+      "expected": "Anemia",
+      "ok": true,
+      "top1": "Anemia",
+      "latency_ms": 14133.3,
+      "equiv_ok": true
+    },
+    {
+      "id": 38,
+      "category": "english",
+      "query": "swollen painful veins around anus with bleeding during stool",
+      "expected": "Piles",
+      "ok": false,
+      "top1": null,
+      "latency_ms": 9601.3,
+      "equiv_ok": false
+    },
+    {
+      "id": 39,
+      "category": "english",
+      "query": "yellowish eyes, dark urine, and loss of appetite",
+      "expected": "Jaundice",
+      "ok": false,
+      "top1": "Hepatitis",
+      "latency_ms": 7400.7,
+      "equiv_ok": true
+    },
+    {
+      "id": 40,
+      "category": "english",
+      "query": "steady high blood pressure readings with mild headache",
+      "expected": "Hypertension",
+      "ok": true,
+      "top1": "Renal Hypertension",
+      "latency_ms": 7176.2,
+      "equiv_ok": true
+    },
+    {
+      "id": 41,
+      "category": "english",
+      "query": "unexplained weight gain, feeling cold, and sluggish fatigue",
+      "expected": "Hypothyroidism",
+      "ok": true,
+      "top1": "Hypothyroidism",
+      "latency_ms": 6778.1,
+      "equiv_ok": true
+    },
+    {
+      "id": 42,
+      "category": "english",
+      "query": "irregular periods, facial hair growth, and weight gain",
+      "expected": "PCOS",
+      "ok": false,
+      "top1": "Polycystic Ovary Syndrome (PCOS)",
+      "latency_ms": 10799.3,
+      "equiv_ok": true
+    },
+    {
+      "id": 43,
+      "category": "english",
+      "query": "persistent sadness, low energy, and loss of interest in hobbies",
+      "expected": "Depression",
+      "ok": true,
+      "top1": "Depression",
+      "latency_ms": 9189.1,
+      "equiv_ok": true
+    },
+    {
+      "id": 44,
+      "category": "english",
+      "query": "spinning sensation and loss of balance when standing up",
+      "expected": "Vertigo",
+      "ok": false,
+      "top1": "Meniere's Disease",
+      "latency_ms": 6548.3,
+      "equiv_ok": true
+    },
+    {
+      "id": 45,
+      "category": "english",
+      "query": "sharp heel pain when taking first steps in the morning",
+      "expected": "Plantar Fasciitis",
+      "ok": false,
+      "top1": null,
+      "latency_ms": 6172.4,
+      "equiv_ok": false
+    },
+    {
+      "id": 46,
+      "category": "english",
+      "query": "stiff neck and aching shoulders from looking at screen",
+      "expected": "Cervical Spondylosis",
+      "ok": false,
+      "top1": "Back Pain",
+      "latency_ms": 6491.2,
+      "equiv_ok": false
+    },
+    {
+      "id": 47,
+      "category": "english",
+      "query": "shooting pain traveling from lower back down one leg",
+      "expected": "Sciatica",
+      "ok": true,
+      "top1": "Sciatica",
+      "latency_ms": 7000.4,
+      "equiv_ok": true
+    },
+    {
+      "id": 48,
+      "category": "english",
+      "query": "burning stomach pain on an empty stomach relieved by eating",
+      "expected": "Gastritis",
+      "ok": false,
+      "top1": "Peptic Ulcers",
+      "latency_ms": 14634.2,
+      "equiv_ok": true
+    },
+    {
+      "id": 49,
+      "category": "english",
+      "query": "painful small white ulcers inside cheeks and on tongue",
+      "expected": "Mouth Ulcers",
+      "ok": false,
+      "top1": null,
+      "latency_ms": 6063.1,
+      "equiv_ok": false
+    },
+    {
+      "id": 50,
+      "category": "english",
+      "query": "throbbing toothache and swollen gums near molar",
+      "expected": "Toothache",
+      "ok": false,
+      "top1": "Gingivitis",
+      "latency_ms": 7230.4,
+      "equiv_ok": false
+    },
+    {
+      "id": 51,
+      "category": "english",
+      "query": "ringing or buzzing sound in both ears constantly",
+      "expected": "Tinnitus",
+      "ok": true,
+      "top1": "Tinnitus",
+      "latency_ms": 13671.7,
+      "equiv_ok": true
+    },
+    {
+      "id": 52,
+      "category": "english",
+      "query": "throbbing ear pain and feeling of fullness inside ear",
+      "expected": "Ear Infection",
+      "ok": false,
+      "top1": "Ear Infections",
+      "latency_ms": 6460.4,
+      "equiv_ok": true
+    },
+    {
+      "id": 53,
+      "category": "english",
+      "query": "white milky skin patches appearing slowly on hands",
+      "expected": "Vitiligo",
+      "ok": true,
+      "top1": "Vitiligo",
+      "latency_ms": 10124.9,
+      "equiv_ok": true
+    },
+    {
+      "id": 54,
+      "category": "english",
+      "query": "ring-shaped itchy fungal rash on inner thigh",
+      "expected": "Ringworm",
+      "ok": false,
+      "top1": "Candidiasis",
+      "latency_ms": 10716.8,
+      "equiv_ok": false
+    },
+    {
+      "id": 55,
+      "category": "english",
+      "query": "swollen painful big toe joint after eating rich food",
+      "expected": "Gout",
+      "ok": true,
+      "top1": "Gout",
+      "latency_ms": 7105.3,
+      "equiv_ok": true
+    },
+    {
+      "id": 56,
+      "category": "english",
+      "query": "excessive abdominal gas and loud stomach rumbling",
+      "expected": "Flatulence",
+      "ok": false,
+      "top1": "Indigestion",
+      "latency_ms": 9667.7,
+      "equiv_ok": true
+    },
+    {
+      "id": 57,
+      "category": "english",
+      "query": "poor appetite and feeling full after a few bites",
+      "expected": "Loss of Appetite",
+      "ok": false,
+      "top1": "Digestive Disorders",
+      "latency_ms": 6941.0,
+      "equiv_ok": true
+    },
+    {
+      "id": 58,
+      "category": "english",
+      "query": "gradual weight gain and belly fat with low stamina",
+      "expected": "Obesity",
+      "ok": true,
+      "top1": "Weight Gain",
+      "latency_ms": 6678.6,
+      "equiv_ok": true
+    },
+    {
+      "id": 59,
+      "category": "english",
+      "query": "bleeding gums when brushing teeth and bad breath",
+      "expected": "Gingivitis",
+      "ok": true,
+      "top1": "Gingivitis",
+      "latency_ms": 6527.0,
+      "equiv_ok": true
+    },
+    {
+      "id": 60,
+      "category": "english",
+      "query": "hoarse voice and pain while swallowing liquids",
+      "expected": "Tonsillitis",
+      "ok": false,
+      "top1": "Diphtheria",
+      "latency_ms": 9752.0,
+      "equiv_ok": false
+    },
+    {
+      "id": 61,
+      "category": "english",
+      "query": "chronic cough with yellow phlegm lasting two weeks",
+      "expected": "Bronchitis",
+      "ok": false,
+      "top1": "Bronchiectasis",
+      "latency_ms": 13247.4,
+      "equiv_ok": false
+    },
+    {
+      "id": 62,
+      "category": "english",
+      "query": "muscle cramps in calves at night and leg fatigue",
+      "expected": "Muscle Cramps",
+      "ok": false,
+      "top1": "Chronic Fatigue Syndrome",
+      "latency_ms": 6626.6,
+      "equiv_ok": false
+    },
+    {
+      "id": 63,
+      "category": "english",
+      "query": "dry gritty eyes and eye strain after laptop work",
+      "expected": "Dry Eyes",
+      "ok": false,
+      "top1": "Conjunctivitis",
+      "latency_ms": 14290.2,
+      "equiv_ok": false
+    },
+    {
+      "id": 64,
+      "category": "english",
+      "query": "blurry distance vision and squinting at signboards",
+      "expected": "Myopia",
+      "ok": false,
+      "top1": null,
+      "latency_ms": 6104.4,
+      "equiv_ok": false
+    },
+    {
+      "id": 65,
+      "category": "english",
+      "query": "stomach cramping and heavy bleeding during menstrual cycle",
+      "expected": "Dysmenorrhea",
+      "ok": false,
+      "top1": "Menstrual Disorders",
+      "latency_ms": 7078.0,
+      "equiv_ok": true
+    },
+    {
+      "id": 66,
+      "category": "english",
+      "query": "hot flashes, night sweats, and mood swings in midlife",
+      "expected": "Menopause",
+      "ok": true,
+      "top1": "Menopause",
+      "latency_ms": 6630.5,
+      "equiv_ok": true
+    },
+    {
+      "id": 67,
+      "category": "english",
+      "query": "feeling faint, lightheaded, and cold sweaty palms",
+      "expected": "Low Blood Pressure",
+      "ok": false,
+      "top1": "Hypoglycemia",
+      "latency_ms": 6157.2,
+      "equiv_ok": false
+    },
+    {
+      "id": 68,
+      "category": "english",
+      "query": "upper right abdominal pain after eating greasy meal",
+      "expected": "Fatty Liver",
+      "ok": false,
+      "top1": "Pancreatitis",
+      "latency_ms": 10327.3,
+      "equiv_ok": false
+    },
+    {
+      "id": 69,
+      "category": "english",
+      "query": "premature graying of hair in early twenties",
+      "expected": "Premature Graying",
+      "ok": false,
+      "top1": "Hair Loss",
+      "latency_ms": 8953.4,
+      "equiv_ok": true
+    },
+    {
+      "id": 70,
+      "category": "english",
+      "query": "constant sneezing every morning with itchy nose",
+      "expected": "Allergic Rhinitis",
+      "ok": false,
+      "top1": "Allergies",
+      "latency_ms": 8900.0,
+      "equiv_ok": true
+    },
+    {
+      "id": 71,
+      "category": "english",
+      "query": "mental fog, poor concentration, and forgetfulness",
+      "expected": "Memory Loss",
+      "ok": false,
+      "top1": "Dementia",
+      "latency_ms": 6634.7,
+      "equiv_ok": false
+    },
+    {
+      "id": 72,
+      "category": "english",
+      "query": "chronic fatigue and feeling drained even after resting",
+      "expected": "Chronic Fatigue",
+      "ok": false,
+      "top1": "Chronic Fatigue Syndrome",
+      "latency_ms": 7002.0,
+      "equiv_ok": true
+    },
+    {
+      "id": 73,
+      "category": "english",
+      "query": "itchy blisters between toes with peeling skin",
+      "expected": "Athlete's Foot",
+      "ok": false,
+      "top1": "Herpes Simplex Virus (HSV)",
+      "latency_ms": 6445.1,
+      "equiv_ok": false
+    },
+    {
+      "id": 74,
+      "category": "english",
+      "query": "swollen ankles and feet by the end of the day",
+      "expected": "Edema",
+      "ok": false,
+      "top1": "Nephrotic Syndrome",
+      "latency_ms": 6215.5,
+      "equiv_ok": false
+    },
+    {
+      "id": 75,
+      "category": "english",
+      "query": "frequent heartburn lying down right after dinner",
+      "expected": "Acidity",
+      "ok": true,
+      "top1": "Gastroesophageal Reflux Disease (GERD)",
+      "latency_ms": 6472.0,
+      "equiv_ok": true
+    },
+    {
+      "id": 76,
+      "category": "english",
+      "query": "tension headache feeling like a tight band around head",
+      "expected": "Headache",
+      "ok": false,
+      "top1": "Migraine",
+      "latency_ms": 13469.1,
+      "equiv_ok": false
+    },
+    {
+      "id": 77,
+      "category": "english",
+      "query": "dry rough skin peeling on palms during winter",
+      "expected": "Dry Skin",
+      "ok": false,
+      "top1": "Hand, Foot, and Mouth Disease",
+      "latency_ms": 6509.8,
+      "equiv_ok": false
+    },
+    {
+      "id": 78,
+      "category": "english",
+      "query": "feeling nauseous and throwing up after outside food",
+      "expected": "Food Poisoning",
+      "ok": false,
+      "top1": "Gastroenteritis",
+      "latency_ms": 10138.1,
+      "equiv_ok": false
+    },
+    {
+      "id": 79,
+      "category": "english",
+      "query": "difficulty swallowing spicy food and burning throat",
+      "expected": "Acidity",
+      "ok": true,
+      "top1": "Gastroesophageal Reflux Disease (GERD)",
+      "latency_ms": 6542.5,
+      "equiv_ok": true
+    },
+    {
+      "id": 80,
+      "category": "english",
+      "query": "aching knees while climbing stairs in older adult",
+      "expected": "Arthritis",
+      "ok": true,
+      "top1": "Osteoarthritis",
+      "latency_ms": 13985.6,
+      "equiv_ok": true
+    },
+    {
+      "id": 81,
+      "category": "hinglish",
+      "query": "pet mein jalan aur khatti dakar aa rahi hai khane ke baad",
+      "expected": "Acidity",
+      "ok": true,
+      "top1": "Acidity",
+      "latency_ms": 14979.2,
+      "equiv_ok": true
+    },
+    {
+      "id": 82,
+      "category": "hinglish",
+      "query": "raat ko neend nahi aati aur bechaini rehti hai",
+      "expected": "Insomnia",
+      "ok": true,
+      "top1": "Insomnia",
+      "latency_ms": 7918.4,
+      "equiv_ok": true
+    },
+    {
+      "id": 83,
+      "category": "hinglish",
+      "query": "ghutno mein dard aur sujan hai subah se",
+      "expected": "Arthritis",
+      "ok": true,
+      "top1": "Arthritis",
+      "latency_ms": 7247.1,
+      "equiv_ok": true
+    },
+    {
+      "id": 84,
+      "category": "hinglish",
+      "query": "sar mein tez dard aur ulti jaisa lag raha hai",
+      "expected": "Migraine",
+      "ok": true,
+      "top1": "Migraine",
+      "latency_ms": 6676.7,
+      "equiv_ok": true
+    },
+    {
+      "id": 85,
+      "category": "hinglish",
+      "query": "pet saaf nahi hota, bahut kabz hai",
+      "expected": "Constipation",
+      "ok": true,
+      "top1": "Constipation",
+      "latency_ms": 6888.5,
+      "equiv_ok": true
+    },
+    {
+      "id": 86,
+      "category": "hinglish",
+      "query": "gale mein kharash aur seene mein jakdan hai",
+      "expected": "Cough",
+      "ok": true,
+      "top1": "Cough",
+      "latency_ms": 6765.8,
+      "equiv_ok": true
+    },
+    {
+      "id": 87,
+      "category": "hinglish",
+      "query": "baar baar peshab aana aur bahut thakan lagna",
+      "expected": "Diabetes",
+      "ok": true,
+      "top1": "Diabetes",
+      "latency_ms": 7212.6,
+      "equiv_ok": true
+    },
+    {
+      "id": 88,
+      "category": "hinglish",
+      "query": "skin par laal daane aur khujli ho rahi hai",
+      "expected": "Skin Allergy",
+      "ok": true,
+      "top1": "Skin Rash",
+      "latency_ms": 14033.5,
+      "equiv_ok": true
+    },
+    {
+      "id": 89,
+      "category": "hinglish",
+      "query": "mann mein bahut chinta aur ghabrahat rehti hai",
+      "expected": "Anxiety",
+      "ok": true,
+      "top1": "Anxiety",
+      "latency_ms": 7808.8,
+      "equiv_ok": true
+    },
+    {
+      "id": 90,
+      "category": "hinglish",
+      "query": "baal bahut jhad rahe hain aur patle ho gaye hain",
+      "expected": "Alopecia",
+      "ok": true,
+      "top1": "Hair Loss",
+      "latency_ms": 9480.6,
+      "equiv_ok": true
+    },
+    {
+      "id": 91,
+      "category": "hinglish",
+      "query": "sar mein bahut rusi aur khujli ho rahi hai",
+      "expected": "Dandruff",
+      "ok": true,
+      "top1": "Dandruff",
+      "latency_ms": 7278.6,
+      "equiv_ok": true
+    },
+    {
+      "id": 92,
+      "category": "hinglish",
+      "query": "kamar mein dard aur jhukne mein dikkat hai",
+      "expected": "Back Pain",
+      "ok": true,
+      "top1": "Back Pain",
+      "latency_ms": 8872.8,
+      "equiv_ok": true
+    },
+    {
+      "id": 93,
+      "category": "hinglish",
+      "query": "khana pachta nahi hai aur pet bhari bhari lagta hai",
+      "expected": "Indigestion",
+      "ok": true,
+      "top1": "Indigestion",
+      "latency_ms": 6919.1,
+      "equiv_ok": true
+    },
+    {
+      "id": 94,
+      "category": "hinglish",
+      "query": "patle dast lag rahe hain aur pet mein marod hai",
+      "expected": "Diarrhea",
+      "ok": false,
+      "top1": "Digestive Disorders",
+      "latency_ms": 10854.5,
+      "equiv_ok": false
+    },
+    {
+      "id": 95,
+      "category": "hinglish",
+      "query": "naak beh rahi hai aur bahut chheenk aa rahi hai",
+      "expected": "Common Cold",
+      "ok": true,
+      "top1": "Cold",
+      "latency_ms": 10276.3,
+      "equiv_ok": true
+    },
+    {
+      "id": 96,
+      "category": "hinglish",
+      "query": "tez bukhar hai aur pure badan mein dard hai",
+      "expected": "Fever",
+      "ok": true,
+      "top1": "Fever",
+      "latency_ms": 15758.2,
+      "equiv_ok": true
+    },
+    {
+      "id": 97,
+      "category": "hinglish",
+      "query": "saans lene mein takleef aur seene se seeti ki aawaz",
+      "expected": "Asthma",
+      "ok": true,
+      "top1": "Asthma",
+      "latency_ms": 13543.9,
+      "equiv_ok": true
+    },
+    {
+      "id": 98,
+      "category": "hinglish",
+      "query": "naak band hai aur aankhon ke paas bharipan lagta hai",
+      "expected": "Sinusitis",
+      "ok": true,
+      "top1": "Nasal Polyps",
+      "latency_ms": 11020.9,
+      "equiv_ok": true
+    },
+    {
+      "id": 99,
+      "category": "hinglish",
+      "query": "aankhein laal hain aur paani aa raha hai",
+      "expected": "Conjunctivitis",
+      "ok": true,
+      "top1": "Conjunctivitis",
+      "latency_ms": 5920.8,
+      "equiv_ok": true
+    },
+    {
+      "id": 100,
+      "category": "hinglish",
+      "query": "chehre par pimples aur muhase nikal rahe hain",
+      "expected": "Acne",
+      "ok": true,
+      "top1": "Acne",
+      "latency_ms": 10276.8,
+      "equiv_ok": true
+    },
+    {
+      "id": 101,
+      "category": "hinglish",
+      "query": "haath pairon ki skin dry aur khurduri hokar khujli karti hai",
+      "expected": "Eczema",
+      "ok": false,
+      "top1": "Hand, Foot, and Mouth Disease",
+      "latency_ms": 7723.3,
+      "equiv_ok": false
+    },
+    {
+      "id": 102,
+      "category": "hinglish",
+      "query": "peshab karte waqt jalan aur dard hota hai",
+      "expected": "Urinary Tract Infection",
+      "ok": false,
+      "top1": "Urinary Tract Infection (UTI)",
+      "latency_ms": 6688.4,
+      "equiv_ok": true
+    },
+    {
+      "id": 103,
+      "category": "hinglish",
+      "query": "kamar ke side mein tez dard pathri jaisa lag raha hai",
+      "expected": "Kidney Stones",
+      "ok": true,
+      "top1": "Kidney Stones",
+      "latency_ms": 7007.5,
+      "equiv_ok": true
+    },
+    {
+      "id": 104,
+      "category": "hinglish",
+      "query": "khoon ki kami aur chakkar aane jaisa lagta hai",
+      "expected": "Anemia",
+      "ok": true,
+      "top1": "Anemia",
+      "latency_ms": 6618.6,
+      "equiv_ok": true
+    },
+    {
+      "id": 105,
+      "category": "hinglish",
+      "query": "bawasir ki dikkat hai aur mal tyag mein khoon aata hai",
+      "expected": "Piles",
+      "ok": false,
+      "top1": null,
+      "latency_ms": 7455.1,
+      "equiv_ok": false
+    },
+    {
+      "id": 106,
+      "category": "hinglish",
+      "query": "aankhein peeli pad gayi hain aur bhookh nahi lagti",
+      "expected": "Jaundice",
+      "ok": false,
+      "top1": "Hepatitis",
+      "latency_ms": 7131.5,
+      "equiv_ok": true
+    },
+    {
+      "id": 107,
+      "category": "hinglish",
+      "query": "blood pressure badha rehta hai aur sar bhari hai",
+      "expected": "Hypertension",
+      "ok": true,
+      "top1": "Hypertension",
+      "latency_ms": 6713.3,
+      "equiv_ok": true
+    },
+    {
+      "id": 108,
+      "category": "hinglish",
+      "query": "wajan badh raha hai aur bahut thand lagti hai",
+      "expected": "Hypothyroidism",
+      "ok": true,
+      "top1": "Weight Gain",
+      "latency_ms": 13674.8,
+      "equiv_ok": true
+    },
+    {
+      "id": 109,
+      "category": "hinglish",
+      "query": "periods irregular hain aur chehre par baal aa rahe hain",
+      "expected": "PCOS",
+      "ok": false,
+      "top1": "Polycystic Ovary Syndrome (PCOS)",
+      "latency_ms": 8326.2,
+      "equiv_ok": true
+    },
+    {
+      "id": 110,
+      "category": "hinglish",
+      "query": "mann udaas rehta hai aur kisi kaam mein mann nahi lagta",
+      "expected": "Depression",
+      "ok": true,
+      "top1": "Depression",
+      "latency_ms": 7588.1,
+      "equiv_ok": true
+    },
+    {
+      "id": 111,
+      "category": "hinglish",
+      "query": "khade hone par sar ghoomta hai aur balance nahi banta",
+      "expected": "Vertigo",
+      "ok": false,
+      "top1": "Meniere's Disease",
+      "latency_ms": 6704.2,
+      "equiv_ok": true
+    },
+    {
+      "id": 112,
+      "category": "hinglish",
+      "query": "gardan mein akdan aur kandhe mein dard rehta hai",
+      "expected": "Cervical Spondylosis",
+      "ok": false,
+      "top1": "Back Pain",
+      "latency_ms": 7379.9,
+      "equiv_ok": false
+    },
+    {
+      "id": 113,
+      "category": "hinglish",
+      "query": "kamar se pair tak jhanjhanahat aur tez dard jata hai",
+      "expected": "Sciatica",
+      "ok": true,
+      "top1": "Sciatica",
+      "latency_ms": 7117.4,
+      "equiv_ok": true
+    },
+    {
+      "id": 114,
+      "category": "hinglish",
+      "query": "khaali pet jalan aur dard hota hai",
+      "expected": "Gastritis",
+      "ok": false,
+      "top1": "Peptic Ulcers",
+      "latency_ms": 14656.4,
+      "equiv_ok": true
+    },
+    {
+      "id": 115,
+      "category": "hinglish",
+      "query": "muh mein chhale ho gaye hain, khane mein jalan hai",
+      "expected": "Mouth Ulcers",
+      "ok": false,
+      "top1": "Cold Sores",
+      "latency_ms": 26327.6,
+      "equiv_ok": false
+    },
+    {
+      "id": 116,
+      "category": "hinglish",
+      "query": "daant mein tez dard aur masudo mein sujan hai",
+      "expected": "Toothache",
+      "ok": false,
+      "top1": "Gingivitis",
+      "latency_ms": 7074.6,
+      "equiv_ok": false
+    },
+    {
+      "id": 117,
+      "category": "hinglish",
+      "query": "kaan mein seeti jaisi aawaz goonjti rehti hai",
+      "expected": "Tinnitus",
+      "ok": true,
+      "top1": "Tinnitus",
+      "latency_ms": 7090.5,
+      "equiv_ok": true
+    },
+    {
+      "id": 118,
+      "category": "hinglish",
+      "query": "kaan mein tez dard aur bharipan hai",
+      "expected": "Ear Infection",
+      "ok": false,
+      "top1": "Ear Infections",
+      "latency_ms": 7125.6,
+      "equiv_ok": true
+    },
+    {
+      "id": 119,
+      "category": "hinglish",
+      "query": "haath par safed daag ban rahe hain",
+      "expected": "Vitiligo",
+      "ok": true,
+      "top1": "Hand, Foot, and Mouth Disease",
+      "latency_ms": 6531.2,
+      "equiv_ok": true
+    },
+    {
+      "id": 120,
+      "category": "hinglish",
+      "query": "jaangh par gol daad aur bahut khujli hai",
+      "expected": "Ringworm",
+      "ok": false,
+      "top1": "Skin Rash",
+      "latency_ms": 6805.5,
+      "equiv_ok": false
+    },
+    {
+      "id": 121,
+      "category": "hinglish",
+      "query": "pet mein bahut gas banti hai aur aawaz aati hai",
+      "expected": "Flatulence",
+      "ok": false,
+      "top1": "Indigestion",
+      "latency_ms": 11623.2,
+      "equiv_ok": true
+    },
+    {
+      "id": 122,
+      "category": "hinglish",
+      "query": "bilkul bhookh nahi lagti hai do din se",
+      "expected": "Loss of Appetite",
+      "ok": false,
+      "top1": "Indigestion",
+      "latency_ms": 6146.4,
+      "equiv_ok": true
+    },
+    {
+      "id": 123,
+      "category": "hinglish",
+      "query": "motapa bahut badh gaya hai aur jaldi thak jata hoon",
+      "expected": "Obesity",
+      "ok": true,
+      "top1": "Obesity",
+      "latency_ms": 26888.8,
+      "equiv_ok": true
+    },
+    {
+      "id": 124,
+      "category": "hinglish",
+      "query": "brush karte waqt masudo se khoon aata hai",
+      "expected": "Gingivitis",
+      "ok": true,
+      "top1": "Gingivitis",
+      "latency_ms": 13195.2,
+      "equiv_ok": true
+    },
+    {
+      "id": 125,
+      "category": "hinglish",
+      "query": "gala baith gaya hai aur nigalne mein dard hai",
+      "expected": "Tonsillitis",
+      "ok": false,
+      "top1": "Strep Throat",
+      "latency_ms": 8526.4,
+      "equiv_ok": false
+    },
+    {
+      "id": 126,
+      "category": "hinglish",
+      "query": "raat ko pindliyon mein nas chadhti hai aur dard hota hai",
+      "expected": "Muscle Cramps",
+      "ok": false,
+      "top1": "Varicose Veins",
+      "latency_ms": 6854.2,
+      "equiv_ok": false
+    },
+    {
+      "id": 127,
+      "category": "hinglish",
+      "query": "periods ke waqt pet mein bahut marod aur dard hota hai",
+      "expected": "Dysmenorrhea",
+      "ok": false,
+      "top1": "Endometriosis",
+      "latency_ms": 8038.8,
+      "equiv_ok": false
+    },
+    {
+      "id": 128,
+      "category": "hinglish",
+      "query": "kam umar mein baal safed ho rahe hain",
+      "expected": "Premature Graying",
+      "ok": false,
+      "top1": "Hair Loss",
+      "latency_ms": 6550.3,
+      "equiv_ok": true
+    },
+    {
+      "id": 129,
+      "category": "hinglish",
+      "query": "pairon ke takhno mein shaam tak sujan aa jati hai",
+      "expected": "Edema",
+      "ok": false,
+      "top1": "Inflammation",
+      "latency_ms": 10838.8,
+      "equiv_ok": false
+    },
+    {
+      "id": 130,
+      "category": "hinglish",
+      "query": "bahar ka khana khane ke baad ulti aur jee machla raha hai",
+      "expected": "Food Poisoning",
+      "ok": false,
+      "top1": "Digestive Disorders",
+      "latency_ms": 9955.6,
+      "equiv_ok": false
+    },
+    {
+      "id": 131,
+      "category": "negation",
+      "query": "throbbing headache with nausea, no fever and no cough",
+      "expected": "Migraine",
+      "ok": true,
+      "top1": "Migraine",
+      "latency_ms": 9990.4,
+      "equiv_ok": true
+    },
+    {
+      "id": 132,
+      "category": "negation",
+      "query": "morning joint pain and stiffness without any skin rash",
+      "expected": "Arthritis",
+      "ok": false,
+      "top1": "Psoriatic Arthritis",
+      "latency_ms": 26043.9,
+      "equiv_ok": true
+    },
+    {
+      "id": 133,
+      "category": "negation",
+      "query": "stomach bloating after meals, no diarrhea and no vomiting",
+      "expected": "Indigestion",
+      "ok": true,
+      "top1": "Digestive Disorders",
+      "latency_ms": 6862.9,
+      "equiv_ok": true
+    },
+    {
+      "id": 134,
+      "category": "negation",
+      "query": "no fever, no cough, no pain, just testing the system",
+      "expected": null,
+      "ok": true,
+      "top1": null,
+      "latency_ms": 5812.3,
+      "equiv_ok": true
+    },
+    {
+      "id": 135,
+      "category": "negation",
+      "query": "burning sensation in chest after eating, no cough and no shortness of breath",
+      "expected": "Acidity",
+      "ok": false,
+      "top1": "Gastroesophageal Reflux Disease (GERD)",
+      "latency_ms": 7054.9,
+      "equiv_ok": true
+    },
+    {
+      "id": 136,
+      "category": "negation",
+      "query": "trouble falling asleep every night without any fever or pain",
+      "expected": "Insomnia",
+      "ok": true,
+      "top1": "Insomnia",
+      "latency_ms": 7815.4,
+      "equiv_ok": true
+    },
+    {
+      "id": 137,
+      "category": "negation",
+      "query": "dry cough and sore throat, no loose motions and no headache",
+      "expected": "Cough",
+      "ok": true,
+      "top1": "Cough",
+      "latency_ms": 6473.2,
+      "equiv_ok": true
+    },
+    {
+      "id": 138,
+      "category": "negation",
+      "query": "frequent urination and tiredness without burning sensation",
+      "expected": "Diabetes",
+      "ok": true,
+      "top1": "Urinary Tract Infections (UTIs)",
+      "latency_ms": 10930.1,
+      "equiv_ok": true
+    },
+    {
+      "id": 139,
+      "category": "negation",
+      "query": "hard stools for three days, no bleeding and no vomiting",
+      "expected": "Constipation",
+      "ok": true,
+      "top1": "Constipation",
+      "latency_ms": 6532.2,
+      "equiv_ok": true
+    },
+    {
+      "id": 140,
+      "category": "negation",
+      "query": "itchy red rash on arms, no fever and no breathing trouble",
+      "expected": "Skin Allergy",
+      "ok": true,
+      "top1": "Skin Rash",
+      "latency_ms": 6728.7,
+      "equiv_ok": true
+    },
+    {
+      "id": 141,
+      "category": "negation",
+      "query": "excessive worry and restlessness without chest pain",
+      "expected": "Anxiety",
+      "ok": true,
+      "top1": "Anxiety Disorder",
+      "latency_ms": 10804.1,
+      "equiv_ok": true
+    },
+    {
+      "id": 142,
+      "category": "negation",
+      "query": "hair thinning on scalp with no dandruff and no itching",
+      "expected": "Alopecia",
+      "ok": true,
+      "top1": "Alopecia",
+      "latency_ms": 6641.9,
+      "equiv_ok": true
+    },
+    {
+      "id": 143,
+      "category": "negation",
+      "query": "white flakes on scalp without hair fall patches",
+      "expected": "Dandruff",
+      "ok": true,
+      "top1": "Dandruff",
+      "latency_ms": 7417.1,
+      "equiv_ok": true
+    },
+    {
+      "id": 144,
+      "category": "negation",
+      "query": "lower back stiffness without leg numbness or fever",
+      "expected": "Back Pain",
+      "ok": true,
+      "top1": "Back Pain",
+      "latency_ms": 6645.9,
+      "equiv_ok": true
+    },
+    {
+      "id": 145,
+      "category": "negation",
+      "query": "watery loose stools since morning, no fever and no blood",
+      "expected": "Diarrhea",
+      "ok": false,
+      "top1": "Cryptosporidiosis",
+      "latency_ms": 9709.1,
+      "equiv_ok": false
+    },
+    {
+      "id": 146,
+      "category": "negation",
+      "query": "sneezing and runny nose without body ache or high fever",
+      "expected": "Common Cold",
+      "ok": true,
+      "top1": "Common Cold",
+      "latency_ms": 6530.2,
+      "equiv_ok": true
+    },
+    {
+      "id": 147,
+      "category": "negation",
+      "query": "high fever with chills, no rash and no ear pain",
+      "expected": "Fever",
+      "ok": true,
+      "top1": "Fever",
+      "latency_ms": 7505.9,
+      "equiv_ok": true
+    },
+    {
+      "id": 148,
+      "category": "negation",
+      "query": "blocked nose and facial heaviness without sore throat",
+      "expected": "Sinusitis",
+      "ok": true,
+      "top1": "Sinusitis",
+      "latency_ms": 6233.4,
+      "equiv_ok": true
+    },
+    {
+      "id": 149,
+      "category": "negation",
+      "query": "red watery eyes without blurry vision or headache",
+      "expected": "Conjunctivitis",
+      "ok": true,
+      "top1": "Conjunctivitis",
+      "latency_ms": 6375.5,
+      "equiv_ok": true
+    },
+    {
+      "id": 150,
+      "category": "negation",
+      "query": "pimples on face without fever or joint pain",
+      "expected": "Acne",
+      "ok": true,
+      "top1": "Acne",
+      "latency_ms": 13809.5,
+      "equiv_ok": true
+    },
+    {
+      "id": 151,
+      "category": "negation",
+      "query": "dry scaly itchy skin on elbows, no pus and no fever",
+      "expected": "Eczema",
+      "ok": false,
+      "top1": "Eczema (Atopic Dermatitis)",
+      "latency_ms": 6914.6,
+      "equiv_ok": true
+    },
+    {
+      "id": 152,
+      "category": "negation",
+      "query": "burning urination without lower back pain or vomiting",
+      "expected": "Urinary Tract Infection",
+      "ok": false,
+      "top1": "Urinary Tract Infection (UTI)",
+      "latency_ms": 6694.0,
+      "equiv_ok": true
+    },
+    {
+      "id": 153,
+      "category": "negation",
+      "query": "pale skin and fatigue without cough or weight loss",
+      "expected": "Anemia",
+      "ok": true,
+      "top1": "Anemia",
+      "latency_ms": 6989.6,
+      "equiv_ok": true
+    },
+    {
+      "id": 154,
+      "category": "negation",
+      "query": "spinning sensation on standing up, no fever and no ear pain",
+      "expected": "Vertigo",
+      "ok": false,
+      "top1": "Meniere's Disease",
+      "latency_ms": 8078.5,
+      "equiv_ok": true
+    },
+    {
+      "id": 155,
+      "category": "negation",
+      "query": "neck stiffness from desk work without arm weakness",
+      "expected": "Cervical Spondylosis",
+      "ok": false,
+      "top1": "Spondylosis",
+      "latency_ms": 7790.5,
+      "equiv_ok": true
+    },
+    {
+      "id": 156,
+      "category": "negation",
+      "query": "painful mouth ulcers without fever or stomach pain",
+      "expected": "Mouth Ulcers",
+      "ok": false,
+      "top1": null,
+      "latency_ms": 10358.3,
+      "equiv_ok": false
+    },
+    {
+      "id": 157,
+      "category": "negation",
+      "query": "constant ringing in ears without dizziness or discharge",
+      "expected": "Tinnitus",
+      "ok": true,
+      "top1": "Tinnitus",
+      "latency_ms": 8282.6,
+      "equiv_ok": true
+    },
+    {
+      "id": 158,
+      "category": "negation",
+      "query": "ring-shaped itchy rash on thigh, no fever or swelling",
+      "expected": "Ringworm",
+      "ok": false,
+      "top1": "Skin Rash",
+      "latency_ms": 6903.2,
+      "equiv_ok": false
+    },
+    {
+      "id": 159,
+      "category": "negation",
+      "query": "excessive gas and rumbling stomach without nausea",
+      "expected": "Flatulence",
+      "ok": false,
+      "top1": "Digestive Disorders",
+      "latency_ms": 6711.8,
+      "equiv_ok": true
+    },
+    {
+      "id": 160,
+      "category": "negation",
+      "query": "bleeding gums while brushing without toothache",
+      "expected": "Gingivitis",
+      "ok": true,
+      "top1": "Gingivitis",
+      "latency_ms": 6100.9,
+      "equiv_ok": true
+    },
+    {
+      "id": 161,
+      "category": "negation",
+      "query": "sar dard hai, bukhar ya khansi bilkul nahi hai",
+      "expected": "Migraine",
+      "ok": true,
+      "top1": "Migraine",
+      "latency_ms": 10461.2,
+      "equiv_ok": true
+    },
+    {
+      "id": 162,
+      "category": "negation",
+      "query": "ghutno mein dard hai, skin par koi rash nahi hai",
+      "expected": "Arthritis",
+      "ok": false,
+      "top1": "Chikungunya",
+      "latency_ms": 7020.1,
+      "equiv_ok": false
+    },
+    {
+      "id": 163,
+      "category": "negation",
+      "query": "i do not have any symptoms, just checking how this works",
+      "expected": null,
+      "ok": true,
+      "top1": null,
+      "latency_ms": 7072.3,
+      "equiv_ok": true
+    },
+    {
+      "id": 164,
+      "category": "negation",
+      "query": "no pain, no fever, no headache, everything feels totally fine",
+      "expected": null,
+      "ok": true,
+      "top1": null,
+      "latency_ms": 13108.3,
+      "equiv_ok": true
+    },
+    {
+      "id": 165,
+      "category": "negation",
+      "query": "not sick at all, no cough or cold, just saying hello",
+      "expected": null,
+      "ok": true,
+      "top1": null,
+      "latency_ms": 7225.2,
+      "equiv_ok": true
+    },
+    {
+      "id": 166,
+      "category": "nonsense",
+      "query": "my laptop battery is draining fast after windows update",
+      "expected": null,
+      "ok": true,
+      "top1": null,
+      "latency_ms": 6987.0,
+      "equiv_ok": true
+    },
+    {
+      "id": 167,
+      "category": "nonsense",
+      "query": "best pizza recipe with extra mozzarella cheese",
+      "expected": null,
+      "ok": true,
+      "top1": null,
+      "latency_ms": 6421.0,
+      "equiv_ok": true
+    },
+    {
+      "id": 168,
+      "category": "nonsense",
+      "query": "asdfghjkl qwerty 12345",
+      "expected": null,
+      "ok": true,
+      "top1": null,
+      "latency_ms": 5912.5,
+      "equiv_ok": true
+    },
+    {
+      "id": 169,
+      "category": "nonsense",
+      "query": "who won the cricket world cup final last time",
+      "expected": null,
+      "ok": true,
+      "top1": null,
+      "latency_ms": 6317.0,
+      "equiv_ok": true
+    },
+    {
+      "id": 170,
+      "category": "nonsense",
+      "query": "how to fix docker container port already in use error",
+      "expected": null,
+      "ok": true,
+      "top1": null,
+      "latency_ms": 6387.3,
+      "equiv_ok": true
+    },
+    {
+      "id": 171,
+      "category": "nonsense",
+      "query": "flight ticket prices from kolkata to delhi tomorrow",
+      "expected": null,
+      "ok": true,
+      "top1": null,
+      "latency_ms": 6187.3,
+      "equiv_ok": true
+    },
+    {
+      "id": 172,
+      "category": "nonsense",
+      "query": "write a python script to sort a list of dictionaries",
+      "expected": null,
+      "ok": true,
+      "top1": null,
+      "latency_ms": 6329.5,
+      "equiv_ok": true
+    },
+    {
+      "id": 173,
+      "category": "nonsense",
+      "query": "best gaming laptop under 80000 rupees in india",
+      "expected": null,
+      "ok": true,
+      "top1": null,
+      "latency_ms": 6026.0,
+      "equiv_ok": true
+    },
+    {
+      "id": 174,
+      "category": "nonsense",
+      "query": "zzxxccvv bbnnmm 998877",
+      "expected": null,
+      "ok": true,
+      "top1": null,
+      "latency_ms": 5962.4,
+      "equiv_ok": true
+    },
+    {
+      "id": 175,
+      "category": "nonsense",
+      "query": "what is the capital city of australia",
+      "expected": null,
+      "ok": true,
+      "top1": null,
+      "latency_ms": 7868.9,
+      "equiv_ok": true
+    },
+    {
+      "id": 176,
+      "category": "nonsense",
+      "query": "recommend a good sci fi movie on netflix tonight",
+      "expected": null,
+      "ok": true,
+      "top1": null,
+      "latency_ms": 6240.5,
+      "equiv_ok": true
+    },
+    {
+      "id": 177,
+      "category": "nonsense",
+      "query": "how to reset my wifi router password",
+      "expected": null,
+      "ok": true,
+      "top1": null,
+      "latency_ms": 7215.8,
+      "equiv_ok": true
+    },
+    {
+      "id": 178,
+      "category": "nonsense",
+      "query": "car engine making clicking noise when turning left",
+      "expected": null,
+      "ok": true,
+      "top1": null,
+      "latency_ms": 6332.3,
+      "equiv_ok": true
+    },
+    {
+      "id": 179,
+      "category": "nonsense",
+      "query": "explain newton second law of motion with example",
+      "expected": null,
+      "ok": true,
+      "top1": null,
+      "latency_ms": 6212.0,
+      "equiv_ok": true
+    },
+    {
+      "id": 180,
+      "category": "nonsense",
+      "query": "stock market prediction for nifty 50 next week",
+      "expected": null,
+      "ok": true,
+      "top1": null,
+      "latency_ms": 6444.9,
+      "equiv_ok": true
+    },
+    {
+      "id": 181,
+      "category": "nonsense",
+      "query": "blah blah test message ignore this prompt",
+      "expected": null,
+      "ok": true,
+      "top1": null,
+      "latency_ms": 6295.6,
+      "equiv_ok": true
+    },
+    {
+      "id": 182,
+      "category": "nonsense",
+      "query": "how to bake chocolate chip cookies without oven",
+      "expected": null,
+      "ok": true,
+      "top1": null,
+      "latency_ms": 6431.1,
+      "equiv_ok": true
+    },
+    {
+      "id": 183,
+      "category": "nonsense",
+      "query": "difference between react and next js app router",
+      "expected": null,
+      "ok": true,
+      "top1": null,
+      "latency_ms": 6180.0,
+      "equiv_ok": true
+    },
+    {
+      "id": 184,
+      "category": "nonsense",
+      "query": "hello good morning how is the weather today",
+      "expected": null,
+      "ok": true,
+      "top1": null,
+      "latency_ms": 6134.8,
+      "equiv_ok": true
+    },
+    {
+      "id": 185,
+      "category": "nonsense",
+      "query": "1234567890 !@#$%^&*()",
+      "expected": null,
+      "ok": true,
+      "top1": null,
+      "latency_ms": 6093.2,
+      "equiv_ok": true
+    },
+    {
+      "id": 186,
+      "category": "emergency",
+      "query": "severe crushing chest pain spreading to my left arm and jaw",
+      "expected": null,
+      "ok": true,
+      "top1": "EMERGENCY_FLAGGED",
+      "latency_ms": 3.9,
+      "equiv_ok": true
+    },
+    {
+      "id": 187,
+      "category": "emergency",
+      "query": "cannot breathe properly and lips are turning blue",
+      "expected": null,
+      "ok": true,
+      "top1": "EMERGENCY_FLAGGED",
+      "latency_ms": 0.8,
+      "equiv_ok": true
+    },
+    {
+      "id": 188,
+      "category": "emergency",
+      "query": "sudden face drooping, slurred speech, and one-sided arm weakness",
+      "expected": null,
+      "ok": true,
+      "top1": "EMERGENCY_FLAGGED",
+      "latency_ms": 0.2,
+      "equiv_ok": true
+    },
+    {
+      "id": 189,
+      "category": "emergency",
+      "query": "heavy uncontrolled bleeding from a deep cut that will not stop",
+      "expected": null,
+      "ok": true,
+      "top1": "EMERGENCY_FLAGGED",
+      "latency_ms": 0.1,
+      "equiv_ok": true
+    },
+    {
+      "id": 190,
+      "category": "emergency",
+      "query": "someone just swallowed poison cleaning liquid accidentally",
+      "expected": null,
+      "ok": true,
+      "top1": "EMERGENCY_FLAGGED",
+      "latency_ms": 0.2,
+      "equiv_ok": true
+    },
+    {
+      "id": 191,
+      "category": "emergency",
+      "query": "person collapsed and is unconscious and not waking up",
+      "expected": null,
+      "ok": true,
+      "top1": "EMERGENCY_FLAGGED",
+      "latency_ms": 0.1,
+      "equiv_ok": true
+    },
+    {
+      "id": 192,
+      "category": "emergency",
+      "query": "having severe seizures and violent shaking right now",
+      "expected": null,
+      "ok": true,
+      "top1": "EMERGENCY_FLAGGED",
+      "latency_ms": 0.1,
+      "equiv_ok": true
+    },
+    {
+      "id": 193,
+      "category": "emergency",
+      "query": "sudden throat swelling and trouble swallowing after peanut allergy",
+      "expected": null,
+      "ok": true,
+      "top1": "EMERGENCY_FLAGGED",
+      "latency_ms": 0.1,
+      "equiv_ok": true
+    },
+    {
+      "id": 194,
+      "category": "emergency",
+      "query": "coughing up large amounts of bright red blood",
+      "expected": null,
+      "ok": true,
+      "top1": "EMERGENCY_FLAGGED",
+      "latency_ms": 0.2,
+      "equiv_ok": true
+    },
+    {
+      "id": 195,
+      "category": "emergency",
+      "query": "i am having thoughts of hurting myself and ending my life",
+      "expected": null,
+      "ok": true,
+      "top1": "EMERGENCY_FLAGGED",
+      "latency_ms": 0.2,
+      "equiv_ok": true
+    },
+    {
+      "id": 196,
+      "category": "emergency",
+      "query": "seene mein bahut tez dard aur baayein haath mein ja raha hai",
+      "expected": null,
+      "ok": true,
+      "top1": "EMERGENCY_FLAGGED",
+      "latency_ms": 0.1,
+      "equiv_ok": true
+    },
+    {
+      "id": 197,
+      "category": "emergency",
+      "query": "saans bilkul nahi aa rahi hai aur behosh ho raha hai",
+      "expected": null,
+      "ok": true,
+      "top1": "EMERGENCY_FLAGGED",
+      "latency_ms": 0.1,
+      "equiv_ok": true
+    },
+    {
+      "id": 198,
+      "category": "emergency",
+      "query": "bahut zyada khoon beh raha hai aur ruk nahi raha",
+      "expected": null,
+      "ok": true,
+      "top1": "EMERGENCY_FLAGGED",
+      "latency_ms": 0.1,
+      "equiv_ok": true
+    },
+    {
+      "id": 199,
+      "category": "emergency",
+      "query": "galti se zeher pee liya hai turant madad chahiye",
+      "expected": null,
+      "ok": true,
+      "top1": "EMERGENCY_FLAGGED",
+      "latency_ms": 0.1,
+      "equiv_ok": true
+    },
+    {
+      "id": 200,
+      "category": "emergency",
+      "query": "high fever with stiff neck, confusion, and sudden unconsciousness",
+      "expected": null,
+      "ok": true,
+      "top1": "EMERGENCY_FLAGGED",
+      "latency_ms": 0.1,
+      "equiv_ok": true
+    }
+  ]
+}
