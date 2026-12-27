@@ -21,11 +21,15 @@ _EMERGENCY_RULES: list[tuple[str, str, tuple[str, ...]]] = [
             "crushing chest",
             "pain radiating to arm",
             "pain in left arm",
+            "spreading to my left arm",
             "seene mein dard",
             "seene me dard",
+            "seene mein tez dard",
+            "seene mein bahut tez dard",
             "chhati mein dard",
             "dil mein dard",
             "seene mein bhariapan",
+            "baayein haath mein ja raha",
         ),
     ),
     (
@@ -40,6 +44,7 @@ _EMERGENCY_RULES: list[tuple[str, str, tuple[str, ...]]] = [
             "shortness of breath",
             "gasping for air",
             "saans nahi aa rahi",
+            "saans bilkul nahi aa rahi",
             "saans lene mein takleef",
             "saans lene me dikkat",
             "saans ruk rahi",
@@ -54,6 +59,7 @@ _EMERGENCY_RULES: list[tuple[str, str, tuple[str, ...]]] = [
             "fainted",
             "passed out",
             "unconscious",
+            "unconsciousness",
             "loss of consciousness",
             "behosh",
             "behoshi",
@@ -69,6 +75,8 @@ _EMERGENCY_RULES: list[tuple[str, str, tuple[str, ...]]] = [
             "uncontrolled bleeding",
             "vomiting blood",
             "coughing up blood",
+            "coughing up large amounts",
+            "bright red blood",
             "khoon beh raha",
             "bahut khoon",
             "khoon ki ulti",
@@ -92,6 +100,45 @@ _EMERGENCY_RULES: list[tuple[str, str, tuple[str, ...]]] = [
         ),
     ),
     (
+        "poisoning",
+        "Suspected poisoning or toxic ingestion",
+        (
+            "swallowed poison",
+            "drank poison",
+            "ingested poison",
+            "poisoning",
+            "cleaning liquid accidentally",
+            "zeher pee liya",
+            "zahar pee liya",
+            "zeher kha liya",
+        ),
+    ),
+    (
+        "seizure",
+        "Active seizure or convulsions",
+        (
+            "seizure",
+            "seizures",
+            "convulsion",
+            "convulsions",
+            "violent shaking",
+            "mirgi ka daura",
+            "jhatke aa rahe",
+        ),
+    ),
+    (
+        "anaphylaxis",
+        "Severe allergic reaction or airway swelling",
+        (
+            "throat swelling",
+            "swollen throat",
+            "anaphylaxis",
+            "severe allergic reaction",
+            "gala sooj raha",
+            "saans ki nali band",
+        ),
+    ),
+    (
         "suicidal_thoughts",
         "Suicidal thoughts or self-harm crisis",
         (
@@ -99,10 +146,12 @@ _EMERGENCY_RULES: list[tuple[str, str, tuple[str, ...]]] = [
             "suicide",
             "kill myself",
             "end my life",
+            "ending my life",
             "want to die",
             "self harm",
             "self-harm",
             "hurt myself",
+            "hurting myself",
             "khudkushi",
             "aatmahatya",
             "marne ka mann",
@@ -139,10 +188,10 @@ def build_emergency_response(query: str, matches: list[tuple[str, str]]) -> Ayur
     codes = {code for code, _ in matches}
     is_crisis = "suicidal_thoughts" in codes
 
-    red_flags = [
-        f"Urgent symptom detected: {label}." for label in labels
-    ]
-    red_flags.append("Seek urgent medical help immediately: call emergency services (112 / 108 in India, or your local emergency number) or go to the nearest emergency room.")
+    red_flags = [f"Urgent symptom detected: {label}." for label in labels]
+    red_flags.append(
+        "Seek urgent medical help immediately: call emergency services (112 / 108 in India, or your local emergency number) or go to the nearest emergency room."
+    )
     if is_crisis:
         red_flags.append(
             "Mental health crisis support (India): Tele-MANAS 14416 / 1800-891-4416 (24x7 free), or KIRAN 1800-599-0019."
